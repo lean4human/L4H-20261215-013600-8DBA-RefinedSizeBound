@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-013600-8DBA-RefinedSizeBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "57751bd70b7ed96ae1800a8493fd0daa15704f0335d4f3e29c6f912e30e19538",
+      "source": {
+        "revision": "2ac492ecb44a8fc6f22017cd1d4590161593f60a",
+        "path": "README.md",
+        "sha256": "ad1be352aed877b593acffde1fe5b692d455a7d15b889d213cfc846b422bfec9",
+        "authors": [
+          "Peter Frankl"
+        ],
+        "locator": "Section 1, Theorem 1.3 part (i), page 2",
+        "prior_credit": "Peter Frankl supplied the cited multiply intersecting family result."
+      },
+      "reading": {
+        "en": {
+          "statement": "If a covering $r$-wise union family with $r\\ge 3$ is contained in no Brace–Daykin family on an $(r+1)$-set, its size is at most $(r+6)2^n/2^{r+2}$.",
+          "title": "A refined size bound for covering union families",
+          "value": "This result isolates a step in the finite union family argument so its hypotheses and conclusion can be checked independently."
+        },
+        "zh": {
+          "statement": "若覆盖的 $r\\ge 3$ 重并集族不包含于任何由 $r+1$ 元子集定义的 Brace–Daykin 族，则其大小至多为 $(r+6)2^n/2^{r+2}$。",
+          "title": "覆盖并集族的加强大小上界",
+          "value": "此命题独立列出有限并集族论证中使用的条件和结论，便于核验。"
+        }
+      }
+    }
+  }
 }
